@@ -1,0 +1,251 @@
+@charset "utf-8";
+
+/*banner*/
+.banner .banner1 { position: relative; height: 900px; background: url(../images/main/visual_01.jpg) no-repeat center / cover ; }
+.banner .banner2 { position: relative; height: 900px; background: url(../images/main/visual_02.jpg) no-repeat center / cover ; }
+
+.banner .banner_txt { position: absolute; left: 0; top: 50%; transform: translateY(-50%); color: #fff; padding: 0 10vw; }
+.banner .banner_txt h3 { font-size: 10rem; font-family: var(--sub-font); font-weight: 400; margin-bottom: 20px; }
+.banner .banner_txt p { font-size: 2.5rem; } 
+
+.banner .control { position: absolute; left: 0; bottom: 80px; z-index: 20; width: 100%; display: flex; gap: 20px;  align-items: center; padding: 0 10vw;  }
+.banner .swiper-button-prev { position: static; color: transparent; background: url(../images/main/prev_w.png)no-repeat center ;margin-top: 0; width: 34px; height: 13px; }
+.banner .swiper-button-next { position: static; color: transparent; background: url(../images/main/next_w.png)no-repeat center ; margin-top: 0; width: 34px; height: 13px; }
+.banner .pause { font-size: 0; background: url(../images/main/btn_puase.png) no-repeat center; width: 20px; height: 20px; cursor: pointer; }
+.banner .play { display: none; font-size: 0; background: url(../images/main/btn_play.png) no-repeat center;  width: 20px; height: 20px; cursor: pointer; }
+
+
+@media(max-width:1200px){
+    .banner .banner1 { height: 800px; }
+    .banner .banner2 { height: 800px; }
+    .banner .banner_txt h3 { font-size: 7rem;  margin-bottom: 15px; }
+    .banner .banner_txt p { font-size: 2rem; } 
+}
+@media(max-width:750px){
+    .banner .banner1 { height: 700px; }
+    .banner .banner2 { height: 700px; }
+    .banner .banner_txt h3 { font-size: 4rem; }
+    .banner .banner_txt p { font-size: 1.6rem; } 
+}
+
+
+
+/*section 공통*/
+h2 { display: inline-block; font-family: var(--sub-font) ;  font-size: 2.5rem;  color: var(--main-color); border-top: 2px solid var(--main-color); border-radius: 50%; padding: 20px; }
+
+h2 + p { font-size: 4rem; font-family: var(--sub-font); }
+
+
+
+
+
+
+
+/*best_menu*/
+.best_menu { padding: 150px 0; background: url(../images/main/best_bg.png) no-repeat center 0 / cover; text-align: center; }
+.best_menu h2 + p  { margin-bottom: 50px; }
+.best_menu .swiper-slide { transform: scale(0.8); }
+.best_menu .swiper-slide-active { transform: scale(1)}
+.best_menu .best_list ul { margin-bottom: 50px; }
+.best_menu .best_list ul li > a {display: block; position: relative; }
+.best_menu .best_list ul li img { width: 100%; transition: all 0.5s; }
+.best_menu .best_list ul li img:last-child { position: absolute; left: 0; top: 0; opacity: 0;  }
+.best_menu .best_list ul li:hover img:first-child { opacity: 0;}
+.best_menu .best_list ul li:hover img:last-child { opacity: 1;}
+.best_menu .best_name { font-size: 2.5rem; font-weight: 500; margin: 50px 0 30px; }
+.best_menu .swiper-pagination { top: auto; bottom: 0; width: 80%;left: 50%; transform: translateX(-50%); background: #eee; height: 2px;  }
+.best_menu .swiper-pagination-progressbar-fill { background: var(--main-color)  }
+.best_menu .btn_more a { display: inline-block; font-size: 1.8rem; background: url(../images/main/more.png) no-repeat right center ; padding-right: 25px;}
+
+
+
+
+@media(max-width:1024px){
+    .best_menu h2 { font-size: 2rem; }
+    .best_menu h2 + p  { font-size: 3rem;  }
+    .best_menu .best_name { font-size: 2rem;  margin: 30px 0 15px; }
+    .best_menu .btn_more a { font-size: 1.6rem; }
+}
+
+@media(max-width:750px){
+    .best_menu { padding: 100px 0; }
+    .best_menu h2 { font-size: 1.8rem; }
+    .best_menu h2 + p  { font-size: 2.5rem;  }
+}
+
+
+
+
+/*story*/
+.story { width: 100%;  padding: 150px 0; background: url(../images/main/brand_bg.jpg) no-repeat center / cover;  }
+.story .inner { display: flex;  align-items: center; justify-content: center; }
+.story .story_title p { color: #fff; }
+.story .story_txt { display: grid; grid-template-columns: auto auto; gap: 200px; color: #fff; margin-top: 50px; }
+.story .story_txt .btn_more a { color: #000; display: inline-block; font-size: 1.8rem;  background:  url(../images/main/more.png) no-repeat right center  ; padding-right: 25px; filter: invert(1); }
+
+
+
+
+@media(max-width:1200px){
+    .story .story_title h2 { font-size: 2rem; }
+    .story .story_title p { font-size: 3rem; }
+    .story .story_txt {  margin-top: 30px; }
+}
+
+@media(max-width:1024px){
+    .story .story_title { text-align: center; }
+    .story .story_txt {  grid-template-columns: 100%; gap: 30px; }
+    .story .story_txt p { text-align: center; order: 1 ;  }
+    .story .story_txt .btn_more  { text-align: center; order: 2;  }
+}
+@media(max-width:750px){
+    .story .story_title h2 { font-size: 1.8rem; }
+    .story .story_title p { font-size: 2.5rem; }
+    .story .story_txt p { font-size: 1.4rem; }
+    .story .story_txt .btn_more a { font-size: 1.4rem;  }
+}
+
+
+
+
+/*new_menu*/
+.new_menu { padding: 150px 0; background: #fffbeb;text-align: center;  }
+.new_menu .inner { display: grid; grid-template-columns: 30% auto; gap: 30px; margin-top: 50px; }
+.new_menu .new_txt ul { text-align: left;  }
+.new_menu .new_txt ul li { display: inline-block; padding: 15px 20px; margin: 5px 0;  font-size: 2rem;  border-radius: 40px; background: #f4e7d0; cursor: pointer; }
+.new_menu .new_img a:not(:first-child) { display: none; }
+.new_menu .new_img img { width: 100%; border-radius: 30px; }
+
+.new_menu .new_txt ul li.active { background: var(--main-color); color: #fff; }
+
+
+
+@media(max-width:1400px){
+    .new_menu .new_txt ul li {padding: 10px 20px;  font-size: 1.8rem; }
+    .new_menu h2 { font-size: 2rem; }
+    .new_menu h2 + p { font-size: 3rem; }
+}
+@media(max-width:1100px){
+    .new_menu .inner { grid-template-columns: 1fr; gap: 30px; }
+    .new_menu .new_txt ul li {padding: 10px 20px;  font-size: 1.6rem; }
+}
+@media(max-width:750px){
+    .new_menu {  padding: 100px 0; }
+    .new_menu .new_txt ul li {padding: 5px 15px;  font-size: 1.4rem; }
+    .new_menu h2 { font-size: 1.6rem; }
+    .new_menu h2 + p { font-size: 2.5rem; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
